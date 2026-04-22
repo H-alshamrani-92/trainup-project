@@ -1,0 +1,9 @@
+# Query: /api/register
+# ContextLines: 1
+
+1 result - 1 file
+
+IMPLEMENTATION_SUMMARY.md:
+  16  **Integrated API Endpoints:**
+  17: 1. POST /api/accounts/register/ - User registration
+  18  2. POST /api/verify-email/ - Email verification
